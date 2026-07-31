@@ -1,0 +1,441 @@
+disease,relation,drug,rotate_score,raw_rotate_rank,predicted_rank_after_filtering,inverse_offlabel_degree,inverse_offlabel_degree_rank_all_drugs,total_training_degree,total_training_degree_rank_all_drugs
+glaucoma,off-label use_inv,Physostigmine,-6.682647228240967,1,1,2,267,46,844
+glaucoma,off-label use_inv,Atenolol,-6.7175092697143555,3,2,10,59,96,363
+glaucoma,off-label use_inv,Lixisenatide,-6.772689342498779,5,3,0,484,6,2352
+glaucoma,off-label use_inv,Triamterene,-6.7757344245910645,6,4,1,365,78,493
+glaucoma,off-label use_inv,Benzocaine,-6.794992446899414,7,5,6,108,182,103
+glaucoma,off-label use_inv,Dibromotyrosine,-6.816824913024902,8,6,0,484,8,2110
+glaucoma,off-label use_inv,Paclitaxel,-6.823281764984131,9,7,24,16,258,39
+glaucoma,off-label use_inv,Apraclonidine,-6.823454856872559,10,8,1,365,48,817
+glaucoma,off-label use_inv,Bumetanide,-6.833593368530273,12,9,5,137,66,600
+glaucoma,off-label use_inv,Mannitol,-6.847308158874512,14,10,0,484,64,625
+glaucoma,off-label use_inv,Potassium bicarbonate,-6.887530326843262,15,11,3,202,36,1007
+glaucoma,off-label use_inv,Pentamidine,-6.924238681793213,16,12,2,267,72,545
+glaucoma,off-label use_inv,Lithium carbonate,-6.925877094268799,17,13,2,267,66,600
+glaucoma,off-label use_inv,Fentanyl,-6.9265594482421875,18,14,0,484,138,181
+glaucoma,off-label use_inv,Nitroglycerin,-6.927285671234131,19,15,6,108,36,1007
+glaucoma,off-label use_inv,Pramocaine,-6.929096698760986,20,16,0,484,130,208
+glaucoma,off-label use_inv,Prednisolone,-6.933064937591553,21,17,39,4,548,4
+glaucoma,off-label use_inv,Omoconazole,-6.951370716094971,22,18,0,484,14,1694
+glaucoma,off-label use_inv,Prednisone,-6.95954704284668,23,19,31,8,442,10
+glaucoma,off-label use_inv,Timolol,-6.967860698699951,24,20,7,90,118,252
+bacterial pneumonia,off-label use_inv,Cyclacillin,-6.0955986976623535,13,1,5,137,34,1039
+bacterial pneumonia,off-label use_inv,Enoxacin,-6.151149272918701,18,2,5,137,20,1451
+bacterial pneumonia,off-label use_inv,Chloramphenicol,-6.162703514099121,21,3,7,90,108,298
+bacterial pneumonia,off-label use_inv,Oxacillin,-6.222416877746582,23,4,6,108,42,908
+bacterial pneumonia,off-label use_inv,Sulfisoxazole,-6.227760314941406,25,5,5,137,112,276
+bacterial pneumonia,off-label use_inv,Cloxacillin,-6.2449188232421875,26,6,6,108,42,908
+bacterial pneumonia,off-label use_inv,Demeclocycline,-6.252392768859863,27,7,14,37,114,264
+bacterial pneumonia,off-label use_inv,Tetracycline,-6.285327434539795,28,8,15,32,184,100
+bacterial pneumonia,off-label use_inv,Meticillin,-6.290225028991699,29,9,6,108,28,1191
+bacterial pneumonia,off-label use_inv,Benzylpenicillin,-6.340702533721924,30,10,5,137,178,108
+bacterial pneumonia,off-label use_inv,Mezlocillin,-6.359810829162598,33,11,8,79,40,951
+bacterial pneumonia,off-label use_inv,Meclocycline,-6.362473487854004,36,12,14,37,114,264
+bacterial pneumonia,off-label use_inv,Oxytetracycline,-6.368585586547852,37,13,12,50,140,174
+bacterial pneumonia,off-label use_inv,Probenecid,-6.410780906677246,39,14,0,484,138,181
+bacterial pneumonia,off-label use_inv,Clindamycin,-6.451773643493652,40,15,17,29,102,326
+bacterial pneumonia,off-label use_inv,Ceftizoxime,-6.489016056060791,41,16,0,484,58,693
+bacterial pneumonia,off-label use_inv,Fosfomycin,-6.510806560516357,42,17,0,484,10,1924
+bacterial pneumonia,off-label use_inv,Sulfacetamide,-6.533987998962402,43,18,3,202,130,208
+bacterial pneumonia,off-label use_inv,Vancomycin,-6.543473243713379,44,19,9,69,54,731
+bacterial pneumonia,off-label use_inv,Azlocillin,-6.545714378356934,45,20,5,137,32,1095
+coronary artery disease,off-label use_inv,Atenolol,-6.206830978393555,1,1,10,59,96,363
+coronary artery disease,off-label use_inv,Metoprolol,-6.40142822265625,2,2,15,32,148,160
+coronary artery disease,off-label use_inv,Heparin,-6.5303802490234375,5,3,6,108,104,315
+coronary artery disease,off-label use_inv,Telmisartan,-6.5362324714660645,6,4,3,202,88,406
+coronary artery disease,off-label use_inv,Nitroglycerin,-6.539872646331787,7,5,6,108,36,1007
+coronary artery disease,off-label use_inv,Etacrynic acid,-6.553147315979004,8,6,5,137,62,642
+coronary artery disease,off-label use_inv,Parnaparin,-6.563958644866943,9,7,6,108,76,510
+coronary artery disease,off-label use_inv,Bumetanide,-6.613278865814209,10,8,5,137,66,600
+coronary artery disease,off-label use_inv,Anagliptin,-6.638141632080078,12,9,0,484,4,2731
+coronary artery disease,off-label use_inv,Dipyridamole,-6.661253452301025,13,10,3,202,132,203
+coronary artery disease,off-label use_inv,Amlodipine,-6.670961380004883,14,11,0,484,144,166
+coronary artery disease,off-label use_inv,Paclitaxel,-6.671059608459473,15,12,24,16,258,39
+coronary artery disease,off-label use_inv,Atorvastatin,-6.681905746459961,16,13,0,484,110,283
+coronary artery disease,off-label use_inv,Enoxaparin,-6.697357177734375,17,14,6,108,82,456
+coronary artery disease,off-label use_inv,Dalteparin,-6.713515281677246,18,15,6,108,86,422
+coronary artery disease,off-label use_inv,Methotrexate,-6.714164733886719,19,16,27,12,228,59
+coronary artery disease,off-label use_inv,Amiloride,-6.723923683166504,21,17,4,164,80,472
+coronary artery disease,off-label use_inv,Pravastatin,-6.730161190032959,22,18,0,484,138,181
+coronary artery disease,off-label use_inv,Prazosin,-6.748251438140869,25,19,1,365,46,844
+coronary artery disease,off-label use_inv,Adomiparin,-6.76344108581543,26,20,6,108,76,510
+rheumatoid arthritis,off-label use_inv,Floxuridine,-6.355386734008789,14,1,0,484,60,674
+rheumatoid arthritis,off-label use_inv,Ifosfamide,-6.39851188659668,19,2,8,79,64,625
+rheumatoid arthritis,off-label use_inv,Mefenamic acid,-6.475243091583252,21,3,1,365,44,875
+rheumatoid arthritis,off-label use_inv,Levocetirizine,-6.491597652435303,22,4,4,164,32,1095
+rheumatoid arthritis,off-label use_inv,Aminosalicylic acid,-6.532876968383789,24,5,4,164,54,731
+rheumatoid arthritis,off-label use_inv,Etoposide,-6.539670944213867,26,6,59,1,196,88
+rheumatoid arthritis,off-label use_inv,Dicoumarol,-6.5532026290893555,29,7,0,484,132,203
+rheumatoid arthritis,off-label use_inv,Dasatinib,-6.61557674407959,35,8,0,484,106,303
+rheumatoid arthritis,off-label use_inv,Erlotinib,-6.6177568435668945,36,9,0,484,100,337
+rheumatoid arthritis,off-label use_inv,Bosentan,-6.628005504608154,38,10,0,484,46,844
+rheumatoid arthritis,off-label use_inv,Phenylbutazone,-6.6333112716674805,39,11,1,365,18,1529
+rheumatoid arthritis,off-label use_inv,Warfarin,-6.658981800079346,42,12,1,365,138,181
+rheumatoid arthritis,off-label use_inv,Docetaxel,-6.695103645324707,45,13,25,13,150,154
+rheumatoid arthritis,off-label use_inv,Simvastatin,-6.707700729370117,47,14,0,484,114,264
+rheumatoid arthritis,off-label use_inv,Atorvastatin,-6.7167134284973145,48,15,0,484,110,283
+rheumatoid arthritis,off-label use_inv,Mesalazine,-6.72288703918457,49,16,3,202,50,790
+rheumatoid arthritis,off-label use_inv,Maraviroc,-6.729800701141357,51,17,0,484,44,875
+rheumatoid arthritis,off-label use_inv,Ceftizoxime,-6.731427192687988,52,18,0,484,58,693
+rheumatoid arthritis,off-label use_inv,Pentamidine,-6.736830234527588,54,19,2,267,72,545
+rheumatoid arthritis,off-label use_inv,Pyrimethamine,-6.737924098968506,55,20,0,484,54,731
+heart failure,off-label use_inv,Amiloride,-6.228569984436035,1,1,4,164,80,472
+heart failure,off-label use_inv,Pentamidine,-6.382102012634277,2,2,2,267,72,545
+heart failure,off-label use_inv,Cimetidine,-6.441728591918945,3,3,2,267,94,375
+heart failure,off-label use_inv,Edetic acid,-6.494421482086182,4,4,0,484,38,975
+heart failure,off-label use_inv,Lisinopril,-6.5014328956604,5,5,10,59,126,219
+heart failure,off-label use_inv,Telmisartan,-6.506464958190918,6,6,3,202,88,406
+heart failure,off-label use_inv,Amlodipine,-6.509261131286621,7,7,0,484,144,166
+heart failure,off-label use_inv,Fosinopril,-6.5681657791137695,8,8,3,202,94,375
+heart failure,off-label use_inv,Potassium bicarbonate,-6.575927257537842,9,9,3,202,36,1007
+heart failure,off-label use_inv,Triamterene,-6.588345050811768,10,10,1,365,78,493
+heart failure,off-label use_inv,Moexipril,-6.593440055847168,11,11,3,202,94,375
+heart failure,off-label use_inv,Simvastatin,-6.603362560272217,12,12,0,484,114,264
+heart failure,off-label use_inv,Valsartan,-6.615687370300293,13,13,3,202,86,422
+heart failure,off-label use_inv,Phenobarbital,-6.660271644592285,15,14,9,69,438,11
+heart failure,off-label use_inv,Quinapril,-6.668139934539795,16,15,3,202,94,375
+heart failure,off-label use_inv,Eprosartan,-6.696529865264893,18,16,3,202,52,764
+heart failure,off-label use_inv,Atenolol,-6.698268413543701,19,17,10,59,96,363
+heart failure,off-label use_inv,Benzocaine,-6.699637413024902,20,18,6,108,182,103
+heart failure,off-label use_inv,Spironolactone,-6.719664096832275,21,19,1,365,146,161
+heart failure,off-label use_inv,Ergocalciferol,-6.733278751373291,23,20,1,365,212,69
+T-cell leukemia,off-label use_inv,Mercaptopurine,-6.600510597229004,1,1,23,17,120,241
+T-cell leukemia,off-label use_inv,Doxorubicin,-6.627780914306641,2,2,15,32,330,19
+T-cell leukemia,off-label use_inv,Tioguanine,-6.6389007568359375,3,3,4,164,74,523
+T-cell leukemia,off-label use_inv,Methotrexate,-6.677355766296387,4,4,27,12,228,59
+T-cell leukemia,off-label use_inv,Mesalazine,-6.684681415557861,5,5,3,202,50,790
+T-cell leukemia,off-label use_inv,Bendamustine,-6.718365669250488,6,6,3,202,36,1007
+T-cell leukemia,off-label use_inv,Vincristine,-6.729527473449707,7,7,14,37,170,119
+T-cell leukemia,off-label use_inv,Etoposide,-6.772278785705566,8,8,59,1,196,88
+T-cell leukemia,off-label use_inv,Methoxsalen,-6.834075450897217,9,9,7,90,124,227
+T-cell leukemia,off-label use_inv,Acetylsalicylic acid,-6.875359058380127,10,10,0,484,96,363
+T-cell leukemia,off-label use_inv,Ifosfamide,-6.876697540283203,11,11,8,79,64,625
+T-cell leukemia,off-label use_inv,Bleomycin,-6.884031295776367,12,12,5,137,84,440
+T-cell leukemia,off-label use_inv,Pegaspargase,-6.8902974128723145,13,13,0,484,10,1924
+T-cell leukemia,off-label use_inv,Auranofin,-6.897555828094482,14,14,5,137,74,523
+T-cell leukemia,off-label use_inv,Teniposide,-6.9026875495910645,15,15,3,202,40,951
+T-cell leukemia,off-label use_inv,Pemetrexed,-6.930945873260498,16,16,0,484,38,975
+T-cell leukemia,off-label use_inv,Cladribine,-6.947607040405273,17,17,6,108,62,642
+T-cell leukemia,off-label use_inv,Sulfadiazine,-6.96744441986084,18,18,12,50,104,315
+T-cell leukemia,off-label use_inv,Volanesorsen,-6.973593235015869,19,19,0,484,4,2731
+T-cell leukemia,off-label use_inv,Daunorubicin,-6.985124588012695,20,20,4,164,150,154
+malaria,off-label use_inv,Trimethoprim,-6.238245010375977,7,1,22,18,106,303
+malaria,off-label use_inv,Minocycline,-6.242043972015381,8,2,14,37,174,114
+malaria,off-label use_inv,Ciprofloxacin,-6.243994235992432,9,3,8,79,146,161
+malaria,off-label use_inv,Metronidazole,-6.260672092437744,10,4,7,90,110,283
+malaria,off-label use_inv,Demeclocycline,-6.263589859008789,11,5,14,37,114,264
+malaria,off-label use_inv,Chloramphenicol,-6.334705352783203,12,6,7,90,108,298
+malaria,off-label use_inv,Ofloxacin,-6.360443115234375,14,7,9,69,224,62
+malaria,off-label use_inv,Levofloxacin,-6.379644393920898,15,8,3,202,140,174
+malaria,off-label use_inv,Erythromycin,-6.400451183319092,16,9,30,10,168,125
+malaria,off-label use_inv,Norfloxacin,-6.45598030090332,18,10,9,69,248,50
+malaria,off-label use_inv,Sulfadiazine,-6.482875347137451,19,11,12,50,104,315
+malaria,off-label use_inv,Cimetidine,-6.5184245109558105,21,12,2,267,94,375
+malaria,off-label use_inv,Oxytetracycline,-6.5334601402282715,22,13,12,50,140,174
+malaria,off-label use_inv,Meclocycline,-6.55919885635376,23,14,14,37,114,264
+malaria,off-label use_inv,Auranofin,-6.564301013946533,24,15,5,137,74,523
+malaria,off-label use_inv,Sulfamethoxazole,-6.570362567901611,25,16,21,20,112,276
+malaria,off-label use_inv,Pentamidine,-6.588092803955078,26,17,2,267,72,545
+malaria,off-label use_inv,Fluconazole,-6.627904415130615,30,18,15,32,66,600
+malaria,off-label use_inv,Dasatinib,-6.645398139953613,31,19,0,484,106,303
+malaria,off-label use_inv,Meropenem,-6.649825096130371,32,20,12,50,50,790
+schizophrenia,off-label use_inv,Escitalopram,-6.386228084564209,2,1,4,164,82,456
+schizophrenia,off-label use_inv,Bupropion,-6.412472724914551,4,2,3,202,98,345
+schizophrenia,off-label use_inv,Opipramol,-6.577688694000244,6,3,0,484,6,2352
+schizophrenia,off-label use_inv,Sibutramine,-6.581999778747559,7,4,0,484,80,472
+schizophrenia,off-label use_inv,Sertraline,-6.591653347015381,8,5,3,202,72,545
+schizophrenia,off-label use_inv,Fluoxetine,-6.592770099639893,9,6,10,59,220,64
+schizophrenia,off-label use_inv,Methylphenidate,-6.623206615447998,10,7,3,202,112,276
+schizophrenia,off-label use_inv,Meprobamate,-6.637843132019043,11,8,0,484,230,57
+schizophrenia,off-label use_inv,Clomipramine,-6.65281867980957,13,9,5,137,74,523
+schizophrenia,off-label use_inv,Trazodone,-6.655557155609131,14,10,1,365,62,642
+schizophrenia,off-label use_inv,Citalopram,-6.661970138549805,15,11,4,164,66,600
+schizophrenia,off-label use_inv,Topiramate,-6.677665710449219,17,12,1,365,122,236
+schizophrenia,off-label use_inv,Medroxyprogesterone acetate,-6.678398609161377,18,13,4,164,238,54
+schizophrenia,off-label use_inv,Paroxetine,-6.690031051635742,20,14,3,202,136,191
+schizophrenia,off-label use_inv,Lithium carbonate,-6.709240436553955,21,15,2,267,66,600
+schizophrenia,off-label use_inv,Dipyridamole,-6.716513633728027,23,16,3,202,132,203
+schizophrenia,off-label use_inv,Sagopilone,-6.719971656799316,24,17,0,484,2,3514
+schizophrenia,off-label use_inv,Amisulpride,-6.720254421234131,25,18,2,267,12,1803
+schizophrenia,off-label use_inv,Velaglucerase alfa,-6.722812652587891,26,19,0,484,4,2731
+schizophrenia,off-label use_inv,Minoxidil,-6.728011131286621,29,20,0,484,68,579
+tuberculosis,off-label use_inv,Ozenoxacin,-6.759771823883057,1,1,0,484,2,3514
+tuberculosis,off-label use_inv,Nadifloxacin,-6.801566123962402,2,2,0,484,2,3514
+tuberculosis,off-label use_inv,Dichlororibofuranosylbenzimidazole,-6.818615436553955,3,3,0,484,2,3514
+tuberculosis,off-label use_inv,Citrulline,-6.832981109619141,4,4,3,202,32,1095
+tuberculosis,off-label use_inv,Faropenem,-6.840732097625732,5,5,0,484,4,2731
+tuberculosis,off-label use_inv,1-Dodecanol,-6.8518757820129395,6,6,0,484,2,3514
+tuberculosis,off-label use_inv,Lanadelumab,-6.854160308837891,7,7,0,484,6,2352
+tuberculosis,off-label use_inv,Lodoxamide,-6.857420921325684,8,8,3,202,14,1694
+tuberculosis,off-label use_inv,Dipivefrin,-6.864235877990723,9,9,0,484,16,1614
+tuberculosis,off-label use_inv,"1-{(2S,5S)-4-FLUORO-5-[(TRITYLOXY)METHYL]TETRAHYDROFURAN-2-YL}PYRIMIDINE-2,4(1H,3H)-DIONE",-6.870456218719482,10,10,0,484,2,3514
+tuberculosis,off-label use_inv,Tazarotene,-6.871331214904785,11,11,0,484,22,1369
+tuberculosis,off-label use_inv,GW-590735,-6.875227928161621,12,12,0,484,4,2731
+tuberculosis,off-label use_inv,Ingenol mebutate,-6.88287353515625,13,13,0,484,18,1529
+tuberculosis,off-label use_inv,ALPHA-HYDROXYFARNESYLPHOSPHONIC ACID,-6.886314392089844,14,14,0,484,4,2731
+tuberculosis,off-label use_inv,"[1-(1-Methyl-4,5-Dioxo-Pent-2-Enylcarbamoyl)-2-Phenyl-Ethyl]-Carbamic Acid Benzyl Ester",-6.9026312828063965,15,15,0,484,2,3514
+tuberculosis,off-label use_inv,4-METHYL-PENTANOIC ACID {1-[4-GUANIDINO-1-(THIAZOLE-2-CARBONYL)-BUTYLCARBAMOYL]-2-METHYL-PROPYL}-AMIDE,-6.903451919555664,16,16,0,484,2,3514
+tuberculosis,off-label use_inv,Hydroquinone,-6.911957740783691,17,17,0,484,28,1191
+tuberculosis,off-label use_inv,Malonic acid,-6.921389579772949,18,18,0,484,4,2731
+tuberculosis,off-label use_inv,Oleandomycin,-6.922313213348389,19,19,3,202,10,1924
+tuberculosis,off-label use_inv,Androstenedione,-6.928279876708984,20,20,0,484,8,2110
+melanoma,off-label use_inv,Methotrexate,-6.596603870391846,1,1,27,12,228,59
+melanoma,off-label use_inv,Mitomycin,-6.667359828948975,3,2,10,59,48,817
+melanoma,off-label use_inv,Pemetrexed,-6.675321578979492,4,3,0,484,38,975
+melanoma,off-label use_inv,Mechlorethamine,-6.7780303955078125,5,4,0,484,98,345
+melanoma,off-label use_inv,Floxuridine,-6.783652305603027,6,5,0,484,60,674
+melanoma,off-label use_inv,Paclitaxel,-6.791761875152588,7,6,24,16,258,39
+melanoma,off-label use_inv,Apraclonidine,-6.827707290649414,8,7,1,365,48,817
+melanoma,off-label use_inv,Etoposide,-6.855307102203369,9,8,59,1,196,88
+melanoma,off-label use_inv,Ifosfamide,-6.860019683837891,11,9,8,79,64,625
+melanoma,off-label use_inv,Ixabepilone,-6.890029430389404,12,10,0,484,52,764
+melanoma,off-label use_inv,Lamotrigine,-6.894076824188232,13,11,2,267,156,144
+melanoma,off-label use_inv,Auranofin,-6.9089837074279785,14,12,5,137,74,523
+melanoma,off-label use_inv,Fondaparinux,-6.917923927307129,15,13,5,137,42,908
+melanoma,off-label use_inv,Promazine,-6.925354957580566,16,14,0,484,160,141
+melanoma,off-label use_inv,Amoxapine,-6.929004669189453,17,15,0,484,142,173
+melanoma,off-label use_inv,Carbamazepine,-6.938722133636475,18,16,8,79,172,116
+melanoma,off-label use_inv,Docetaxel,-6.943389892578125,19,17,25,13,150,154
+melanoma,off-label use_inv,Radium Ra 223 dichloride,-6.954268932342529,20,18,0,484,6,2352
+melanoma,off-label use_inv,Cladribine,-6.9599785804748535,21,19,6,108,62,642
+melanoma,off-label use_inv,Carboplatin,-6.963826656341553,22,20,42,3,188,96
+acne (disease),off-label use_inv,Oxytetracycline,-6.459149360656738,12,1,12,50,140,174
+acne (disease),off-label use_inv,Hydroquinone,-6.489315032958984,15,2,0,484,28,1191
+acne (disease),off-label use_inv,Demeclocycline,-6.492073059082031,16,3,14,37,114,264
+acne (disease),off-label use_inv,Lodoxamide,-6.492271900177002,17,4,3,202,14,1694
+acne (disease),off-label use_inv,Methoxsalen,-6.501053810119629,18,5,7,90,124,227
+acne (disease),off-label use_inv,Nitrofurantoin,-6.518468856811523,20,6,0,484,58,693
+acne (disease),off-label use_inv,Fluconazole,-6.565251350402832,26,7,15,32,66,600
+acne (disease),off-label use_inv,Diethylstilbestrol,-6.585555553436279,28,8,0,484,220,64
+acne (disease),off-label use_inv,Sulfamethoxazole,-6.5916337966918945,29,9,21,20,112,276
+acne (disease),off-label use_inv,Quinestrol,-6.599706172943115,31,10,0,484,154,148
+acne (disease),off-label use_inv,Mestranol,-6.616428375244141,33,11,0,484,110,283
+acne (disease),off-label use_inv,Trimethoprim,-6.623690605163574,34,12,22,18,106,303
+acne (disease),off-label use_inv,Pentamidine,-6.626720905303955,35,13,2,267,72,545
+acne (disease),off-label use_inv,Allantoin,-6.640475749969482,36,14,0,484,44,875
+acne (disease),off-label use_inv,Desogestrel,-6.656304359436035,37,15,2,267,206,74
+acne (disease),off-label use_inv,Auranofin,-6.658061981201172,38,16,5,137,74,523
+acne (disease),off-label use_inv,Fluorometholone,-6.679337024688721,40,17,2,267,74,523
+acne (disease),off-label use_inv,Chlortetracycline,-6.693353652954102,41,18,4,164,16,1614
+acne (disease),off-label use_inv,Chloramphenicol,-6.699586868286133,43,19,7,90,108,298
+acne (disease),off-label use_inv,Nitrofural,-6.704170227050781,44,20,0,484,50,790
+myocardial infarction,off-label use_inv,Pentamidine,-6.300687313079834,13,1,2,267,72,545
+myocardial infarction,off-label use_inv,Warfarin,-6.317322254180908,14,2,1,365,138,181
+myocardial infarction,off-label use_inv,Telmisartan,-6.385721206665039,19,3,3,202,88,406
+myocardial infarction,off-label use_inv,Amlodipine,-6.444983959197998,20,4,0,484,144,166
+myocardial infarction,off-label use_inv,Apraclonidine,-6.468631267547607,21,5,1,365,48,817
+myocardial infarction,off-label use_inv,Methyldopa,-6.4996490478515625,23,6,0,484,100,337
+myocardial infarction,off-label use_inv,Amiloride,-6.5119147300720215,24,7,4,164,80,472
+myocardial infarction,off-label use_inv,Goserelin,-6.538214683532715,27,8,0,484,30,1161
+myocardial infarction,off-label use_inv,Timolol,-6.595458984375,31,9,7,90,118,252
+myocardial infarction,off-label use_inv,Aliskiren,-6.601131916046143,33,10,0,484,76,510
+myocardial infarction,off-label use_inv,Orlistat,-6.649665832519531,40,11,0,484,32,1095
+myocardial infarction,off-label use_inv,Chlorothiazide,-6.6548943519592285,41,12,1,365,272,35
+myocardial infarction,off-label use_inv,Etacrynic acid,-6.6705169677734375,43,13,5,137,62,642
+myocardial infarction,off-label use_inv,Letrozole,-6.678739547729492,45,14,21,20,74,523
+myocardial infarction,off-label use_inv,Methotrexate,-6.685169696807861,46,15,27,12,228,59
+myocardial infarction,off-label use_inv,Salicylamide,-6.707451343536377,50,16,0,484,178,108
+myocardial infarction,off-label use_inv,Pentosan polysulfate,-6.7133073806762695,52,17,0,484,20,1451
+myocardial infarction,off-label use_inv,Reserpine,-6.714262008666992,53,18,0,484,134,200
+myocardial infarction,off-label use_inv,Carvedilol,-6.715481758117676,54,19,2,267,106,303
+myocardial infarction,off-label use_inv,Bumetanide,-6.728221893310547,58,20,5,137,66,600
+kidney cancer,off-label use_inv,Etoposide,-6.909086227416992,1,1,59,1,196,88
+kidney cancer,off-label use_inv,Daunorubicin,-6.957806587219238,2,2,4,164,150,154
+kidney cancer,off-label use_inv,"(2R)-N-{4-[Ethyl(phenyl)sulfamoyl]-2-methylphenyl}-3,3,3-trifluoro-2-hydroxy-2-methylpropanamide",-7.115251541137695,3,3,0,484,2,3514
+kidney cancer,off-label use_inv,Doxorubicin,-7.126805782318115,4,4,15,32,330,19
+kidney cancer,off-label use_inv,K201 free base,-7.190566539764404,5,5,0,484,2,3514
+kidney cancer,off-label use_inv,Regorafenib,-7.198554515838623,6,6,0,484,70,563
+kidney cancer,off-label use_inv,Cetuximab,-7.211308002471924,7,7,0,484,30,1161
+kidney cancer,off-label use_inv,"5,8-Di-Amino-1,4-Dihydroxy-Anthraquinone",-7.214413642883301,8,8,0,484,2,3514
+kidney cancer,off-label use_inv,AMG-510,-7.21579122543335,9,9,0,484,2,3514
+kidney cancer,off-label use_inv,"N,N'-DIMETHYL-N-(ACETYL)-N'-(7-NITROBENZ-2-OXA-1,3-DIAZOL-4-YL)ETHYLENEDIAMINE",-7.2316179275512695,10,10,0,484,2,3514
+kidney cancer,off-label use_inv,Amuvatinib,-7.250692367553711,11,11,0,484,12,1803
+kidney cancer,off-label use_inv,Avelumab,-7.254251003265381,12,12,0,484,4,2731
+kidney cancer,off-label use_inv,Docetaxel,-7.277948379516602,13,13,25,13,150,154
+kidney cancer,off-label use_inv,Guanosine-5'-Triphosphate,-7.285480499267578,14,14,0,484,20,1451
+kidney cancer,off-label use_inv,Epicaptopril,-7.296937942504883,15,15,0,484,2,3514
+kidney cancer,off-label use_inv,Etanercept,-7.302274703979492,16,16,0,484,36,1007
+kidney cancer,off-label use_inv,Anastrozole,-7.302973747253418,17,17,21,20,66,600
+kidney cancer,off-label use_inv,Fiboflapon,-7.312229633331299,18,18,0,484,2,3514
+kidney cancer,off-label use_inv,Anagliptin,-7.313049793243408,19,19,0,484,4,2731
+kidney cancer,off-label use_inv,Methotrexate,-7.3148627281188965,20,20,27,12,228,59
+vitiligo,off-label use_inv,Anthralin,-6.519378185272217,1,1,3,202,12,1803
+vitiligo,off-label use_inv,Mercaptopurine,-6.596232891082764,2,2,23,17,120,241
+vitiligo,off-label use_inv,Methotrexate,-6.743592739105225,4,3,27,12,228,59
+vitiligo,off-label use_inv,"6-hydroxy-1,6-dihydro purine nucleoside",-6.928252696990967,5,4,0,484,2,3514
+vitiligo,off-label use_inv,"N-(1-BENZYL-3,3,3-TRIFLUORO-2,2-DIHYDROXY-PROPYL)-ACETAMIDE",-7.031476020812988,7,5,0,484,2,3514
+vitiligo,off-label use_inv,Sulfadiazine,-7.06575345993042,8,6,12,50,104,315
+vitiligo,off-label use_inv,"1-(2-Chlorophenyl)-3,5-Dimethyl-1h-Pyrazole-4-Carboxylic Acid Ethyl Ester",-7.075960159301758,9,7,0,484,2,3514
+vitiligo,off-label use_inv,Pipradrol,-7.112133979797363,10,8,0,484,4,2731
+vitiligo,off-label use_inv,Pyrimethamine,-7.124492168426514,11,9,0,484,54,731
+vitiligo,off-label use_inv,Tioguanine,-7.145038604736328,12,10,4,164,74,523
+vitiligo,off-label use_inv,3-(4-DIETHYLAMINO-2-HYDROXY-PHENYL)-2-METHYL-PROPIONIC ACID,-7.146164417266846,13,11,0,484,2,3514
+vitiligo,off-label use_inv,D-Proline,-7.1640520095825195,14,12,0,484,2,3514
+vitiligo,off-label use_inv,Benzoyl peroxide,-7.167218208312988,15,13,0,484,68,579
+vitiligo,off-label use_inv,Auranofin,-7.173277378082275,16,14,5,137,74,523
+vitiligo,off-label use_inv,Hydroxyurea,-7.179233551025391,17,15,5,137,86,422
+vitiligo,off-label use_inv,Oxacillin,-7.187427997589111,18,16,6,108,42,908
+vitiligo,off-label use_inv,Procarbazine,-7.198974132537842,19,17,45,2,138,181
+vitiligo,off-label use_inv,Medroxyprogesterone acetate,-7.209275722503662,20,18,4,164,238,54
+vitiligo,off-label use_inv,N-(5-{[(2S)-4-amino-2-(3-chlorophenyl)butanoyl]amino}-1H-indazol-3-yl)benzamide,-7.210595607757568,21,19,0,484,2,3514
+vitiligo,off-label use_inv,Daxalipram,-7.21446418762207,22,20,0,484,2,3514
+gastric cancer,off-label use_inv,Paclitaxel,-6.709192276000977,5,1,24,16,258,39
+gastric cancer,off-label use_inv,Tamoxifen,-6.781984806060791,6,2,25,13,174,114
+gastric cancer,off-label use_inv,L-thioproline,-6.785167694091797,7,3,0,484,2,3514
+gastric cancer,off-label use_inv,Methotrexate,-6.815120220184326,10,4,27,12,228,59
+gastric cancer,off-label use_inv,Mitomycin,-6.833314418792725,11,5,10,59,48,817
+gastric cancer,off-label use_inv,Anastrozole,-6.836785316467285,12,6,21,20,66,600
+gastric cancer,off-label use_inv,Ifosfamide,-6.860275745391846,13,7,8,79,64,625
+gastric cancer,off-label use_inv,Carboplatin,-6.90300178527832,14,8,42,3,188,96
+gastric cancer,off-label use_inv,"4,4'-DIPYRIDYL DISULFIDE",-6.904433727264404,15,9,0,484,2,3514
+gastric cancer,off-label use_inv,Oxaliplatin,-6.908875465393066,17,10,12,50,74,523
+gastric cancer,off-label use_inv,Megestrol acetate,-6.916349411010742,18,11,21,20,88,406
+gastric cancer,off-label use_inv,Leuprolide,-6.929873943328857,19,12,21,20,86,422
+gastric cancer,off-label use_inv,Volanesorsen,-6.935080528259277,20,13,0,484,4,2731
+gastric cancer,off-label use_inv,Floxuridine,-6.945573329925537,21,14,0,484,60,674
+gastric cancer,off-label use_inv,Coenzyme M,-6.952547550201416,22,15,7,90,44,875
+gastric cancer,off-label use_inv,Tipiracil,-6.9691948890686035,23,16,0,484,14,1694
+gastric cancer,off-label use_inv,Gantacurium,-6.97425651550293,24,17,0,484,2,3514
+gastric cancer,off-label use_inv,Dipyridamole,-6.974674701690674,25,18,3,202,132,203
+gastric cancer,off-label use_inv,Balsalazide,-6.985672473907471,26,19,0,484,18,1529
+gastric cancer,off-label use_inv,Pipradrol,-6.99973201751709,27,20,0,484,4,2731
+diabetic retinopathy,off-label use_inv,Quinapril,-6.679412364959717,2,1,3,202,94,375
+diabetic retinopathy,off-label use_inv,Fosinopril,-6.758513927459717,3,2,3,202,94,375
+diabetic retinopathy,off-label use_inv,Levofloxacin,-6.785799980163574,4,3,3,202,140,174
+diabetic retinopathy,off-label use_inv,Moexipril,-6.799998760223389,5,4,3,202,94,375
+diabetic retinopathy,off-label use_inv,Hydralazine,-6.811084747314453,6,5,0,484,118,252
+diabetic retinopathy,off-label use_inv,Ramipril,-6.819293022155762,7,6,3,202,64,625
+diabetic retinopathy,off-label use_inv,Chlorothiazide,-6.835586071014404,8,7,1,365,272,35
+diabetic retinopathy,off-label use_inv,Isotretinoin,-6.838019847869873,9,8,2,267,164,137
+diabetic retinopathy,off-label use_inv,Simvastatin,-6.853100776672363,10,9,0,484,114,264
+diabetic retinopathy,off-label use_inv,Atorvastatin,-6.863545894622803,11,10,0,484,110,283
+diabetic retinopathy,off-label use_inv,Atenolol,-6.866095066070557,12,11,10,59,96,363
+diabetic retinopathy,off-label use_inv,Eletriptan,-6.882705211639404,13,12,0,484,88,406
+diabetic retinopathy,off-label use_inv,Pentamidine,-6.883638381958008,14,13,2,267,72,545
+diabetic retinopathy,off-label use_inv,Metronidazole,-6.9020586013793945,15,14,7,90,110,283
+diabetic retinopathy,off-label use_inv,Cimetidine,-6.903518199920654,16,15,2,267,94,375
+diabetic retinopathy,off-label use_inv,Phenacetin,-6.925121307373047,17,16,0,484,136,191
+diabetic retinopathy,off-label use_inv,Ofloxacin,-6.926810264587402,18,17,9,69,224,62
+diabetic retinopathy,off-label use_inv,Phylloquinone,-6.928807258605957,19,18,4,164,80,472
+diabetic retinopathy,off-label use_inv,Losartan,-6.931216239929199,20,19,2,267,86,422
+diabetic retinopathy,off-label use_inv,Telmisartan,-6.948629856109619,21,20,3,202,88,406
+lung carcinoma,off-label use_inv,Megestrol acetate,-7.17810583114624,1,1,21,20,88,406
+lung carcinoma,off-label use_inv,Docetaxel,-7.280487537384033,2,2,25,13,150,154
+lung carcinoma,off-label use_inv,Etoposide,-7.3034772872924805,3,3,59,1,196,88
+lung carcinoma,off-label use_inv,Nivolumab,-7.365121841430664,4,4,0,484,10,1924
+lung carcinoma,off-label use_inv,Anastrozole,-7.393067359924316,5,5,21,20,66,600
+lung carcinoma,off-label use_inv,Paclitaxel,-7.454159736633301,6,6,24,16,258,39
+lung carcinoma,off-label use_inv,Carboplatin,-7.455312252044678,7,7,42,3,188,96
+lung carcinoma,off-label use_inv,Varlitinib,-7.49581241607666,8,8,0,484,4,2731
+lung carcinoma,off-label use_inv,Difluocortolone,-7.505825042724609,9,9,0,484,8,2110
+lung carcinoma,off-label use_inv,Letrozole,-7.5148234367370605,10,10,21,20,74,523
+lung carcinoma,off-label use_inv,Ifosfamide,-7.515371322631836,11,11,8,79,64,625
+lung carcinoma,off-label use_inv,Zalutumumab,-7.542781829833984,12,12,0,484,2,3514
+lung carcinoma,off-label use_inv,"(5E,7S)-2-amino-7-(4-fluoro-2-pyridin-3-ylphenyl)-4-methyl-7,8-dihydroquinazolin-5(6H)-one oxime",-7.555166721343994,13,13,0,484,2,3514
+lung carcinoma,off-label use_inv,Tixocortol,-7.5789031982421875,14,14,0,484,4,2731
+lung carcinoma,off-label use_inv,Gantacurium,-7.579308032989502,15,15,0,484,2,3514
+lung carcinoma,off-label use_inv,Capecitabine,-7.579400062561035,16,16,22,18,104,315
+lung carcinoma,off-label use_inv,"3-(2-aminoquinazolin-6-yl)-1-(3,3-dimethylindolin-6-yl)-4-methylpyridin-2(1H)-one",-7.581562519073486,17,17,0,484,2,3514
+lung carcinoma,off-label use_inv,L-thioproline,-7.5891947746276855,18,18,0,484,2,3514
+lung carcinoma,off-label use_inv,"Hexane-1,6-Diol",-7.596535682678223,19,19,0,484,6,2352
+lung carcinoma,off-label use_inv,1-Hydroxy-1-Thio-Glycerol,-7.610754013061523,20,20,0,484,2,3514
+narcolepsy,off-label use_inv,Trimipramine,-5.968321323394775,9,1,1,365,120,241
+narcolepsy,off-label use_inv,Venlafaxine,-5.96842098236084,10,2,2,267,92,388
+narcolepsy,off-label use_inv,Doxepin,-5.979325294494629,11,3,0,484,120,241
+narcolepsy,off-label use_inv,Amitriptyline,-6.02085018157959,12,4,5,137,256,40
+narcolepsy,off-label use_inv,Nortriptyline,-6.057531356811523,14,5,3,202,128,214
+narcolepsy,off-label use_inv,Metamfetamine,-6.066478729248047,15,6,0,484,170,119
+narcolepsy,off-label use_inv,Maprotiline,-6.086923599243164,16,7,1,365,102,326
+narcolepsy,off-label use_inv,Risperidone,-6.114149570465088,17,8,1,365,168,125
+narcolepsy,off-label use_inv,Escitalopram,-6.155452728271484,19,9,4,164,82,456
+narcolepsy,off-label use_inv,Fentanyl,-6.2432732582092285,20,10,0,484,138,181
+narcolepsy,off-label use_inv,Trazodone,-6.246893882751465,21,11,1,365,62,642
+narcolepsy,off-label use_inv,Phenelzine,-6.261118412017822,22,12,1,365,110,283
+narcolepsy,off-label use_inv,Ketamine,-6.286402225494385,23,13,4,164,106,303
+narcolepsy,off-label use_inv,Paliperidone,-6.289610385894775,24,14,5,137,188,96
+narcolepsy,off-label use_inv,Tramadol,-6.302474498748779,25,15,3,202,114,264
+narcolepsy,off-label use_inv,Trolnitrate,-6.3167829513549805,26,16,3,202,424,12
+narcolepsy,off-label use_inv,Bupropion,-6.3438944816589355,27,17,3,202,98,345
+narcolepsy,off-label use_inv,Olanzapine,-6.347829818725586,28,18,0,484,252,45
+narcolepsy,off-label use_inv,Desvenlafaxine,-6.359650135040283,29,19,4,164,68,579
+narcolepsy,off-label use_inv,Pseudoephedrine,-6.3965373039245605,30,20,0,484,308,26
+multiple sclerosis,off-label use_inv,Methotrexate,-6.29917573928833,1,1,27,12,228,59
+multiple sclerosis,off-label use_inv,Floxuridine,-6.491769313812256,2,2,0,484,60,674
+multiple sclerosis,off-label use_inv,Epinephrine,-6.569485187530518,3,3,5,137,168,125
+multiple sclerosis,off-label use_inv,Auranofin,-6.596503734588623,4,4,5,137,74,523
+multiple sclerosis,off-label use_inv,Sulfadiazine,-6.607163906097412,5,5,12,50,104,315
+multiple sclerosis,off-label use_inv,Mercaptopurine,-6.666489601135254,6,6,23,17,120,241
+multiple sclerosis,off-label use_inv,Aminosalicylic acid,-6.670209884643555,7,7,4,164,54,731
+multiple sclerosis,off-label use_inv,Anthralin,-6.675288677215576,9,8,3,202,12,1803
+multiple sclerosis,off-label use_inv,Azathioprine,-6.689846992492676,10,9,10,59,86,422
+multiple sclerosis,off-label use_inv,Felodipine,-6.721474647521973,11,10,2,267,110,283
+multiple sclerosis,off-label use_inv,Lidocaine,-6.738032817840576,12,11,1,365,250,46
+multiple sclerosis,off-label use_inv,Pentamidine,-6.759260177612305,13,12,2,267,72,545
+multiple sclerosis,off-label use_inv,Teniposide,-6.789248943328857,15,13,3,202,40,951
+multiple sclerosis,off-label use_inv,Salicylic acid,-6.819578647613525,17,14,14,37,94,375
+multiple sclerosis,off-label use_inv,Ketoprofen,-6.820535659790039,18,15,4,164,70,563
+multiple sclerosis,off-label use_inv,Cimetidine,-6.8343939781188965,19,16,2,267,94,375
+multiple sclerosis,off-label use_inv,Caffeine,-6.8361945152282715,20,17,2,267,458,9
+multiple sclerosis,off-label use_inv,Etoposide,-6.837235450744629,21,18,59,1,196,88
+multiple sclerosis,off-label use_inv,Acetylsalicylic acid,-6.837400913238525,22,19,0,484,96,363
+multiple sclerosis,off-label use_inv,Mitoxantrone,-6.8398871421813965,23,20,2,267,78,493
+asthma,off-label use_inv,Phenylpropanolamine,-6.403066158294678,13,1,2,267,230,57
+asthma,off-label use_inv,Lidocaine,-6.55570650100708,20,2,1,365,250,46
+asthma,off-label use_inv,Levothyroxine,-6.600855350494385,25,3,0,484,168,125
+asthma,off-label use_inv,Fexofenadine,-6.608973503112793,26,4,2,267,72,545
+asthma,off-label use_inv,Carbinoxamine,-6.621789455413818,28,5,0,484,200,82
+asthma,off-label use_inv,Aminosalicylic acid,-6.624166011810303,30,6,4,164,54,731
+asthma,off-label use_inv,Methotrexate,-6.651327133178711,36,7,27,12,228,59
+asthma,off-label use_inv,Docetaxel,-6.668246269226074,38,8,25,13,150,154
+asthma,off-label use_inv,Trimipramine,-6.669581413269043,39,9,1,365,120,241
+asthma,off-label use_inv,Triethylenetetramine,-6.67501974105835,41,10,2,267,138,181
+asthma,off-label use_inv,Simvastatin,-6.675588607788086,42,11,0,484,114,264
+asthma,off-label use_inv,Clomifene,-6.6897783279418945,45,12,14,37,98,345
+asthma,off-label use_inv,Dicoumarol,-6.694336891174316,46,13,0,484,132,203
+asthma,off-label use_inv,Fluticasone propionate,-6.709532737731934,49,14,0,484,200,82
+asthma,off-label use_inv,Hydrocodone,-6.720490455627441,50,15,0,484,256,40
+asthma,off-label use_inv,Amiloride,-6.720541477203369,51,16,4,164,80,472
+asthma,off-label use_inv,Alfentanil,-6.728789806365967,53,17,0,484,28,1191
+asthma,off-label use_inv,Ibuprofen,-6.72883939743042,54,18,0,484,234,55
+asthma,off-label use_inv,Guaiacol,-6.732980251312256,56,19,0,484,170,119
+asthma,off-label use_inv,Megestrol acetate,-6.745029449462891,60,20,21,20,88,406
+major depressive disorder,off-label use_inv,Sertraline,-6.280462265014648,1,1,3,202,72,545
+major depressive disorder,off-label use_inv,Amisulpride,-6.33200216293335,2,2,2,267,12,1803
+major depressive disorder,off-label use_inv,Fluvoxamine,-6.471705913543701,6,3,5,137,64,625
+major depressive disorder,off-label use_inv,Clomipramine,-6.561850547790527,8,4,5,137,74,523
+major depressive disorder,off-label use_inv,Trimipramine,-6.751611709594727,14,5,1,365,120,241
+major depressive disorder,off-label use_inv,Anastrozole,-6.799430847167969,16,6,21,20,66,600
+major depressive disorder,off-label use_inv,Opipramol,-6.810956001281738,17,7,0,484,6,2352
+major depressive disorder,off-label use_inv,Methylphenidate,-6.85019588470459,18,8,3,202,112,276
+major depressive disorder,off-label use_inv,Phenelzine,-6.881283283233643,20,9,1,365,110,283
+major depressive disorder,off-label use_inv,Medroxyprogesterone acetate,-6.908486366271973,21,10,4,164,238,54
+major depressive disorder,off-label use_inv,Zinc sulfate,-6.922573089599609,22,11,7,90,80,472
+major depressive disorder,off-label use_inv,Carbamazepine,-6.931899070739746,23,12,8,79,172,116
+major depressive disorder,off-label use_inv,Paliperidone,-6.936504364013672,24,13,5,137,188,96
+major depressive disorder,off-label use_inv,Cimetidine,-6.957103729248047,25,14,2,267,94,375
+major depressive disorder,off-label use_inv,Methylprednisolone,-6.958802223205566,26,15,34,6,470,8
+major depressive disorder,off-label use_inv,Toloxatone,-6.964292049407959,27,16,0,484,10,1924
+major depressive disorder,off-label use_inv,Imipramine,-6.965325832366943,28,17,11,55,172,116
+major depressive disorder,off-label use_inv,Diazepam,-6.967901229858398,29,18,1,365,114,264
+major depressive disorder,off-label use_inv,Temsirolimus,-6.969912528991699,30,19,0,484,110,283
+major depressive disorder,off-label use_inv,Clomifene,-6.98807954788208,32,20,14,37,98,345
+multiple sclerosis,off-label use_inv,Methotrexate,-6.29917573928833,1,1,27,12,228,59
+multiple sclerosis,off-label use_inv,Floxuridine,-6.491769313812256,2,2,0,484,60,674
+multiple sclerosis,off-label use_inv,Epinephrine,-6.569485187530518,3,3,5,137,168,125
+multiple sclerosis,off-label use_inv,Auranofin,-6.596503734588623,4,4,5,137,74,523
+multiple sclerosis,off-label use_inv,Sulfadiazine,-6.607163906097412,5,5,12,50,104,315
+multiple sclerosis,off-label use_inv,Mercaptopurine,-6.666489601135254,6,6,23,17,120,241
+multiple sclerosis,off-label use_inv,Aminosalicylic acid,-6.670209884643555,7,7,4,164,54,731
+multiple sclerosis,off-label use_inv,Anthralin,-6.675288677215576,9,8,3,202,12,1803
+multiple sclerosis,off-label use_inv,Azathioprine,-6.689846992492676,10,9,10,59,86,422
+multiple sclerosis,off-label use_inv,Felodipine,-6.721474647521973,11,10,2,267,110,283
+multiple sclerosis,off-label use_inv,Lidocaine,-6.738032817840576,12,11,1,365,250,46
+multiple sclerosis,off-label use_inv,Pentamidine,-6.759260177612305,13,12,2,267,72,545
+multiple sclerosis,off-label use_inv,Teniposide,-6.789248943328857,15,13,3,202,40,951
+multiple sclerosis,off-label use_inv,Salicylic acid,-6.819578647613525,17,14,14,37,94,375
+multiple sclerosis,off-label use_inv,Ketoprofen,-6.820535659790039,18,15,4,164,70,563
+multiple sclerosis,off-label use_inv,Cimetidine,-6.8343939781188965,19,16,2,267,94,375
+multiple sclerosis,off-label use_inv,Caffeine,-6.8361945152282715,20,17,2,267,458,9
+multiple sclerosis,off-label use_inv,Etoposide,-6.837235450744629,21,18,59,1,196,88
+multiple sclerosis,off-label use_inv,Acetylsalicylic acid,-6.837400913238525,22,19,0,484,96,363
+multiple sclerosis,off-label use_inv,Mitoxantrone,-6.8398871421813965,23,20,2,267,78,493

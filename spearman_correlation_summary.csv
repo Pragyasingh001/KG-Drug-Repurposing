@@ -1,0 +1,3 @@
+correlation_type,number_of_diseases,fisher_z_average_rho,simple_mean_rho,median_rho
+Prediction rank vs inverse off-label degree rank,21,0.15541847526968483,0.14357034163024682,0.142159909319886
+Prediction rank vs total training degree rank,21,0.06925667064673682,0.0589726466330505,-0.006769462682562611

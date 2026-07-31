@@ -1,0 +1,4 @@
+source_file,seed,epochs,emb_dim,mrr,hits_at_1,hits_at_3,hits_at_10,timestamp
+results7/mrr_scores.json,7,200,128,0.4598,0.3515,0.5085,0.6791,2026-07-21 01:19:05
+results42/mrr_scores.json,42,200,128,0.4517,0.3418,0.505,0.6664,2026-07-21 00:28:46
+results123/mrr_scores.json,123,200,128,0.4664,0.3619,0.5116,0.6782,2026-07-21 12:15:19

@@ -1,0 +1,10 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.pkl
+*.pth
+*.npy
+**/training_triples/
+training_part/kg_reverse_edges.csv
+kg_filtered.csv
